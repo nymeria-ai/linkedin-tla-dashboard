@@ -120,18 +120,18 @@
   ]
  },
  "program_excl_tla": {
-  "spend": 375345.79939999996,
-  "hsu": 1382,
+  "spend": 290923.6773,
+  "hsu": 1369,
   "qe": 95
  },
  "banners_gifs": {
   "tot": {
-   "n": 105,
-   "spend": 170992.9914,
-   "hsu": 492,
+   "n": 41,
+   "spend": 94603.2104,
+   "hsu": 480,
    "qe": 43,
-   "cps": 347.5467304878049,
-   "cpqe": 3976.5811953488374
+   "cps": 197.09002166666667,
+   "cpqe": 2200.0746604651163
   },
   "weak_adset_copies": [],
   "winners": [
@@ -228,201 +228,6 @@
   ],
   "pause": [
    {
-    "label": "leadgen_pmo_D6_quietly_carrying_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-    ],
-    "spend": 4185.5288,
-    "hsu": 1,
-    "cps": 4185.5288,
-    "aset": 9315.337187827858,
-    "why": "$4,186 spent for 1 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_pmo_quote_william_strategic_role_expert",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-    ],
-    "spend": 3918.4736000000003,
-    "hsu": 1,
-    "cps": 3918.4736000000003,
-    "aset": 7642.14651291641,
-    "why": "$3,918 spent for 1 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_quote_matt_working_for_you_expert",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 3164.8336,
-    "hsu": 1,
-    "cps": 3164.8336,
-    "aset": 4633.220230744101,
-    "why": "$3,165 spent for 1 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_quote_william_automized_demo",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 2026.4682,
-    "hsu": 0,
-    "cps": null,
-    "aset": 4767.834578232385,
-    "why": "$2,026 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_aimarketing_O3_delegate_busywork_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 1702.7009,
-    "hsu": 0,
-    "cps": null,
-    "aset": 3909.224694056816,
-    "why": "$1,703 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_I1_tool_sprawl_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1648.8652,
-    "hsu": 0,
-    "cps": null,
-    "aset": 4774.321577157995,
-    "why": "$1,649 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_pmo_quote_william_executional_partner_expert",
-    "adsets": [
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-    ],
-    "spend": 1632.5063,
-    "hsu": 0,
-    "cps": null,
-    "aset": 4237.232915535711,
-    "why": "$1,633 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_helpdesk_demo_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1578.0693,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5125.190470738412,
-    "why": "$1,578 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_headcount_expert_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1574.6023,
-    "hsu": 1,
-    "cps": 1574.6023,
-    "aset": 5591.484008573717,
-    "why": "$1,575 spent for 1 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_I5_backlog_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1537.4766,
-    "hsu": 0,
-    "cps": null,
-    "aset": 4820.741193028438,
-    "why": "$1,537 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_I2_intake_queue_gif",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1491.1193,
-    "hsu": 0,
-    "cps": null,
-    "aset": 4987.254839295955,
-    "why": "$1,491 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_I1_tool_sprawl_gif",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1473.7631,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5112.820114044415,
-    "why": "$1,474 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_aimarketing_quote_melinda_dont_bother_demo",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 1410.8062,
-    "hsu": 1,
-    "cps": 1410.8062,
-    "aset": 3823.0208715664257,
-    "why": "$1,411 spent for 1 Hard SU across 5 ad set(s)."
-   },
-   {
     "label": "emotional_chase_static",
     "adsets": [
      "us-en-prm-work_mgmt-seniority-lp-banner-skills_lan",
@@ -439,36 +244,6 @@
     "cps": 449.257,
     "aset": 187.50181768515145,
     "why": "CPHSU $449 is +140% vs what its ad sets average ($188)."
-   },
-   {
-    "label": "leadgen_aimarketing_quote_melinda_know_where_expert",
-    "adsets": [
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 1346.2995,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5256.538459926024,
-    "why": "$1,346 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_quote_william_ai_agent_routes_demo",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1333.4559,
-    "hsu": 1,
-    "cps": 1333.4559,
-    "aset": 4887.579391634084,
-    "why": "$1,333 spent for 1 Hard SU across 5 ad set(s)."
    },
    {
     "label": "worksimplified_status-grid_dark_gif",
@@ -492,66 +267,6 @@
     "why": "CPHSU $636 is +186% vs what its ad sets average ($223)."
    },
    {
-    "label": "leadgen_pmo_quote_william_job_description_expert",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-    ],
-    "spend": 1255.7445,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5846.929590951172,
-    "why": "$1,256 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_aimarketing_quote_shirley_stakeholders_demo",
-    "adsets": [
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 1254.5885,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5497.962064731041,
-    "why": "$1,255 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_I4_who_sees_what_gif",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1253.1154,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5837.459328355011,
-    "why": "$1,253 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_aimarketing_quote_shirley_stakeholders_expert",
-    "adsets": [
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 1240.4355,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5331.775096471883,
-    "why": "$1,240 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
     "label": "biggest-goals_board_static",
     "adsets": [
      "us-en-prm-work_mgmt-seniority-lp-banner-skills_lan",
@@ -568,51 +283,6 @@
     "cps": 409.60549999999995,
     "aset": 191.2368265126253,
     "why": "CPHSU $410 is +114% vs what its ad sets average ($191)."
-   },
-   {
-    "label": "leadgen_aimarketing_O1_more_campaigns_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 1199.999,
-    "hsu": 1,
-    "cps": 1199.999,
-    "aset": 4190.786781452565,
-    "why": "$1,200 spent for 1 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_quote_william_ai_agent_routes_expert",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1197.1714,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5132.762941760837,
-    "why": "$1,197 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_I2_intake_queue_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1169.2257,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5647.590782209778,
-    "why": "$1,169 spent for 0 Hard SU across 5 ad set(s)."
    },
    {
     "label": "one-place_split_lavender_static",
@@ -636,66 +306,6 @@
     "why": "$1,143 spent for 1 Hard SU across 11 ad set(s)."
    },
    {
-    "label": "leadgen_aimarketing_M3_workspace_gif",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 1107.6684,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5051.743508916155,
-    "why": "$1,108 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_quote_matt_working_for_you_dark_demo",
-    "adsets": [
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1088.7963,
-    "hsu": 1,
-    "cps": 1088.7963,
-    "aset": 6028.339951389447,
-    "why": "$1,089 spent for 1 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_quote_william_workflows_on_monday_expert",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1088.2412,
-    "hsu": 1,
-    "cps": 1088.2412,
-    "aset": 5294.716444787378,
-    "why": "$1,088 spent for 1 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_pmo_quote_william_job_description_demo",
-    "adsets": [
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-    ],
-    "spend": 1084.9682,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5206.426544423516,
-    "why": "$1,085 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
     "label": "gazillion_dashboard_gif",
     "adsets": [
      "us-en-prm-work_mgmt-seniority-lp-banner-skills_lan",
@@ -712,201 +322,6 @@
     "cps": 1082.1115,
     "aset": 191.01882833691133,
     "why": "$1,082 spent for 1 Hard SU across 8 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_quote_matt_working_for_you_dark_expert",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1073.9779,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5423.423716570702,
-    "why": "$1,074 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_aimarketing_brief_expert_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 1044.6685,
-    "hsu": 0,
-    "cps": null,
-    "aset": 4497.364433490988,
-    "why": "$1,045 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_quote_william_workflows_on_monday_demo",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1035.4412,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5230.675123843665,
-    "why": "$1,035 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_aimarketing_execution_demo_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 1025.9006,
-    "hsu": 1,
-    "cps": 1025.9006,
-    "aset": 4510.514363428694,
-    "why": "$1,026 spent for 1 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_headcount_demo_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 1007.5715,
-    "hsu": 0,
-    "cps": null,
-    "aset": 4990.064515880484,
-    "why": "$1,008 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_pmo_quote_william_strategic_role_demo",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-    ],
-    "spend": 996.7397,
-    "hsu": 0,
-    "cps": null,
-    "aset": 4697.426481766758,
-    "why": "$997 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_I3_ai_guardrails_gif",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 991.6574,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5304.894805567589,
-    "why": "$992 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_aimarketing_quote_melinda_know_where_demo",
-    "adsets": [
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 990.1034,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5369.3946720262165,
-    "why": "$990 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_aimarketing_quote_melinda_dont_bother_expert",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 978.7810000000001,
-    "hsu": 0,
-    "cps": null,
-    "aset": 4940.576598672777,
-    "why": "$979 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_quote_william_automized_expert",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 968.3181,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5502.873624650665,
-    "why": "$968 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_quote_matt_working_for_you_demo",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 961.1059,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5795.3425887768335,
-    "why": "$961 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_it_I4_who_sees_what_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-    ],
-    "spend": 933.0438,
-    "hsu": 0,
-    "cps": null,
-    "aset": 5479.328984399254,
-    "why": "$933 spent for 0 Hard SU across 5 ad set(s)."
-   },
-   {
-    "label": "leadgen_aimarketing_M3_workspace_static",
-    "adsets": [
-     "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-     "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-    ],
-    "spend": 914.2357000000001,
-    "hsu": 0,
-    "cps": null,
-    "aset": 4767.874390500873,
-    "why": "$914 spent for 0 Hard SU across 5 ad set(s)."
    },
    {
     "label": "gift_no-chasing_gif",
@@ -1133,11 +548,11 @@
  "format_compare": {
   "Static": {
    "xlan": {
-    "n": 452,
-    "spend": 82516.446,
-    "hsu": 15,
+    "n": 142,
+    "spend": 9679.3401,
+    "hsu": 2,
     "qe": 0,
-    "cps": 5501.096399999999,
+    "cps": 4839.67005,
     "cpqe": null
    },
    "lan": {
@@ -1149,21 +564,21 @@
     "cpqe": 2324.2526318181817
    },
    "all": {
-    "n": 545,
-    "spend": 133650.0039,
-    "hsu": 295,
+    "n": 235,
+    "spend": 60812.898,
+    "hsu": 282,
     "qe": 22,
-    "cps": 453.0508606779661,
-    "cpqe": 6075.000177272727
+    "cps": 215.64857446808512,
+    "cpqe": 2764.2226363636364
    }
   },
   "GIF": {
    "xlan": {
-    "n": 148,
-    "spend": 16450.4822,
+    "n": 89,
+    "spend": 4865.4655999999995,
     "hsu": 3,
     "qe": 0,
-    "cps": 5483.494066666666,
+    "cps": 1621.8218666666664,
     "cpqe": null
    },
    "lan": {
@@ -1175,12 +590,12 @@
     "cpqe": 1616.8368333333333
    },
    "all": {
-    "n": 220,
-    "spend": 50404.0557,
+    "n": 161,
+    "spend": 38819.0391,
     "hsu": 200,
     "qe": 21,
-    "cps": 252.0202785,
-    "cpqe": 2400.1931285714286
+    "cps": 194.09519550000002,
+    "cpqe": 1848.5256714285715
    }
   },
   "Video": {
