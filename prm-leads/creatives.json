@@ -1,13 +1,13 @@
 {
  "meta": {
   "source": "LinkedIn in-platform (Funnel Gate get_insights, account 507706187)",
-  "window": "2026-11-01..2026-12-09",
+  "window": "2026-11-01..2026-12-10",
   "scope": "PRM ad sets with lead_gen or up_market in the name, groups 691891854 + 1018304264, Airtable excluded",
   "note": "One row per ad name, summed across ad sets",
   "n": 112,
   "ad_sets": 26,
-  "spend_usd": 199666.43,
-  "refreshed_at": "2026-12-10T07:32:11Z",
+  "spend_usd": 207178.34,
+  "refreshed_at": "2026-12-11T06:00:33Z",
   "refresh": "daily 07:45 Israel time"
  },
  "creatives": [
@@ -38,12 +38,12 @@
     "1657583864"
    ],
    "status": "ACTIVE",
-   "impressions": 28456,
-   "clicks": 141,
+   "impressions": 29322,
+   "clicks": 149,
    "landing_page_clicks": 20,
-   "lead_form_opens": 79,
+   "lead_form_opens": 82,
    "linkedin_form_leads": 4,
-   "spend_usd": 7544.91,
+   "spend_usd": 7729.76,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -72,18 +72,18 @@
     "1638491304",
     "1647019754",
     "1646514824",
-    "1651231694",
     "1657622314",
-    "1632059174",
-    "1657457634"
+    "1651231694",
+    "1657457634",
+    "1632059174"
    ],
    "status": "ACTIVE",
-   "impressions": 32696,
-   "clicks": 189,
+   "impressions": 33427,
+   "clicks": 191,
    "landing_page_clicks": 19,
-   "lead_form_opens": 107,
+   "lead_form_opens": 108,
    "linkedin_form_leads": 3,
-   "spend_usd": 7446.27,
+   "spend_usd": 7628.64,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -118,18 +118,56 @@
     "1632145054"
    ],
    "status": "ACTIVE",
-   "impressions": 48592,
-   "clicks": 261,
+   "impressions": 49977,
+   "clicks": 270,
    "landing_page_clicks": 19,
-   "lead_form_opens": 156,
+   "lead_form_opens": 161,
    "linkedin_form_leads": 4,
-   "spend_usd": 6561.31,
+   "spend_usd": 6874.65,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "pmo",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1647172144.jpg"
+  },
+  {
+   "ad_name": "leadgen_pmo_quote_william_job_description_expert",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1643964674",
+    "1651231674",
+    "1646436444",
+    "1651192234",
+    "1657496734",
+    "1657641424",
+    "1644023494"
+   ],
+   "status": "ACTIVE",
+   "impressions": 26464,
+   "clicks": 131,
+   "landing_page_clicks": 23,
+   "lead_form_opens": 74,
+   "linkedin_form_leads": 1,
+   "spend_usd": 4968.12,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "pmo",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643964674.jpg"
   },
   {
    "ad_name": "leadgen_it_helpdesk_demo_static",
@@ -156,12 +194,12 @@
     "1644042174"
    ],
    "status": "ACTIVE",
-   "impressions": 24440,
-   "clicks": 143,
+   "impressions": 24756,
+   "clicks": 144,
    "landing_page_clicks": 45,
-   "lead_form_opens": 58,
+   "lead_form_opens": 59,
    "linkedin_form_leads": 0,
-   "spend_usd": 4864.63,
+   "spend_usd": 4965.66,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -196,12 +234,12 @@
     "1657603444"
    ],
    "status": "ACTIVE",
-   "impressions": 24690,
-   "clicks": 129,
+   "impressions": 25038,
+   "clicks": 133,
    "landing_page_clicks": 15,
-   "lead_form_opens": 74,
+   "lead_form_opens": 78,
    "linkedin_form_leads": 0,
-   "spend_usd": 4846.05,
+   "spend_usd": 4951.49,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -234,12 +272,12 @@
     "1643906454"
    ],
    "status": "ACTIVE",
-   "impressions": 35017,
-   "clicks": 169,
+   "impressions": 35673,
+   "clicks": 171,
    "landing_page_clicks": 65,
-   "lead_form_opens": 82,
+   "lead_form_opens": 83,
    "linkedin_form_leads": 1,
-   "spend_usd": 4763.68,
+   "spend_usd": 4860.93,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -248,12 +286,12 @@
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1647085574.jpg"
   },
   {
-   "ad_name": "leadgen_pmo_quote_william_job_description_expert",
+   "ad_name": "leadgen_it_quote_matt_working_for_you_expert",
    "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
+    "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
    ],
    "lead_types": [
     "Up market"
@@ -263,27 +301,27 @@
     "US"
    ],
    "creative_ids": [
-    "1643964674",
-    "1651231674",
-    "1646436444",
-    "1651192234",
-    "1657496734",
-    "1657641424",
-    "1644023494"
+    "1647037704",
+    "1643916064",
+    "1646505474",
+    "1647029274",
+    "1657447654",
+    "1657447794",
+    "1643887794"
    ],
    "status": "ACTIVE",
-   "impressions": 25349,
-   "clicks": 125,
-   "landing_page_clicks": 23,
-   "lead_form_opens": 72,
-   "linkedin_form_leads": 1,
-   "spend_usd": 4680.61,
+   "impressions": 31884,
+   "clicks": 175,
+   "landing_page_clicks": 18,
+   "lead_form_opens": 107,
+   "linkedin_form_leads": 0,
+   "spend_usd": 4633.34,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
-   "persona": "pmo",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643964674.jpg"
+   "persona": "it",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1647037704.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_O3_delegate_busywork_static",
@@ -312,56 +350,18 @@
     "1657622474"
    ],
    "status": "ACTIVE",
-   "impressions": 25070,
-   "clicks": 138,
+   "impressions": 25363,
+   "clicks": 140,
    "landing_page_clicks": 29,
-   "lead_form_opens": 68,
+   "lead_form_opens": 70,
    "linkedin_form_leads": 0,
-   "spend_usd": 4577.78,
+   "spend_usd": 4626.3,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "marketing",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644033764.jpg"
-  },
-  {
-   "ad_name": "leadgen_it_quote_matt_working_for_you_expert",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1647037704",
-    "1643916064",
-    "1646505474",
-    "1647029274",
-    "1657447654",
-    "1657447794",
-    "1643887794"
-   ],
-   "status": "ACTIVE",
-   "impressions": 31380,
-   "clicks": 171,
-   "landing_page_clicks": 18,
-   "lead_form_opens": 103,
-   "linkedin_form_leads": 0,
-   "spend_usd": 4514.92,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "it",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1647037704.jpg"
   },
   {
    "ad_name": "leadgen_pmo_P1_pace_static",
@@ -390,12 +390,12 @@
     "1638220954"
    ],
    "status": "ACTIVE",
-   "impressions": 20923,
-   "clicks": 102,
+   "impressions": 21602,
+   "clicks": 103,
    "landing_page_clicks": 21,
-   "lead_form_opens": 51,
+   "lead_form_opens": 52,
    "linkedin_form_leads": 1,
-   "spend_usd": 4085.59,
+   "spend_usd": 4256.44,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -430,12 +430,12 @@
     "1638339494"
    ],
    "status": "ACTIVE",
-   "impressions": 21730,
-   "clicks": 119,
+   "impressions": 22003,
+   "clicks": 120,
    "landing_page_clicks": 31,
-   "lead_form_opens": 59,
+   "lead_form_opens": 60,
    "linkedin_form_leads": 0,
-   "spend_usd": 4016.9,
+   "spend_usd": 4058.86,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -464,18 +464,18 @@
     "1643896844",
     "1638309594",
     "1646398114",
-    "1647132964",
     "1657651144",
+    "1647132964",
     "1657593584",
     "1632145044"
    ],
    "status": "ACTIVE",
-   "impressions": 18627,
-   "clicks": 99,
+   "impressions": 19131,
+   "clicks": 101,
    "landing_page_clicks": 15,
-   "lead_form_opens": 57,
+   "lead_form_opens": 59,
    "linkedin_form_leads": 1,
-   "spend_usd": 3638.89,
+   "spend_usd": 3768.7,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -510,12 +510,12 @@
     "1657457624"
    ],
    "status": "ACTIVE",
-   "impressions": 17328,
-   "clicks": 70,
+   "impressions": 17964,
+   "clicks": 71,
    "landing_page_clicks": 18,
-   "lead_form_opens": 33,
+   "lead_form_opens": 34,
    "linkedin_form_leads": 1,
-   "spend_usd": 3583.97,
+   "spend_usd": 3748.22,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -550,56 +550,18 @@
     "1657603304"
    ],
    "status": "ACTIVE",
-   "impressions": 17267,
-   "clicks": 96,
+   "impressions": 17869,
+   "clicks": 101,
    "landing_page_clicks": 25,
-   "lead_form_opens": 39,
+   "lead_form_opens": 42,
    "linkedin_form_leads": 1,
-   "spend_usd": 3521.12,
+   "spend_usd": 3656.92,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "pmo",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643324014.jpg"
-  },
-  {
-   "ad_name": "leadgen_it_quote_matt_working_for_you_demo",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1643984184",
-    "1647076004",
-    "1646417294",
-    "1647153034",
-    "1657486684",
-    "1657535364",
-    "1644023534"
-   ],
-   "status": "ACTIVE",
-   "impressions": 16855,
-   "clicks": 95,
-   "landing_page_clicks": 27,
-   "lead_form_opens": 50,
-   "linkedin_form_leads": 0,
-   "spend_usd": 3427.21,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "it",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643984184.jpg"
   },
   {
    "ad_name": "leadgen_it_I4_who_sees_what_static",
@@ -628,18 +590,56 @@
     "1657467884"
    ],
    "status": "ACTIVE",
-   "impressions": 16360,
-   "clicks": 92,
+   "impressions": 16989,
+   "clicks": 94,
    "landing_page_clicks": 22,
-   "lead_form_opens": 50,
+   "lead_form_opens": 52,
    "linkedin_form_leads": 0,
-   "spend_usd": 3426.17,
+   "spend_usd": 3574.88,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "it",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643906874.jpg"
+  },
+  {
+   "ad_name": "leadgen_it_quote_matt_working_for_you_demo",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1643984184",
+    "1647076004",
+    "1646417294",
+    "1647153034",
+    "1657486684",
+    "1657535364",
+    "1644023534"
+   ],
+   "status": "ACTIVE",
+   "impressions": 17369,
+   "clicks": 96,
+   "landing_page_clicks": 27,
+   "lead_form_opens": 51,
+   "linkedin_form_leads": 0,
+   "spend_usd": 3552.66,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "it",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643984184.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_O3_delegate_busywork_gif",
@@ -663,17 +663,17 @@
     "1651182284",
     "1632135864",
     "1646534044",
-    "1651192224",
     "1657477004",
+    "1651192224",
     "1657447774"
    ],
    "status": "ACTIVE",
-   "impressions": 17812,
+   "impressions": 18107,
    "clicks": 91,
    "landing_page_clicks": 19,
    "lead_form_opens": 47,
    "linkedin_form_leads": 0,
-   "spend_usd": 3354.3,
+   "spend_usd": 3402.34,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -702,18 +702,18 @@
     "1647104514",
     "1646523974",
     "1647153074",
-    "1638491264",
     "1657603154",
+    "1638491264",
     "1632068754",
     "1657467814"
    ],
    "status": "ACTIVE",
-   "impressions": 19621,
-   "clicks": 100,
+   "impressions": 19873,
+   "clicks": 102,
    "landing_page_clicks": 23,
-   "lead_form_opens": 51,
+   "lead_form_opens": 52,
    "linkedin_form_leads": 1,
-   "spend_usd": 3330.44,
+   "spend_usd": 3367.36,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -748,96 +748,18 @@
     "1638240074"
    ],
    "status": "ACTIVE",
-   "impressions": 16466,
-   "clicks": 87,
+   "impressions": 16895,
+   "clicks": 88,
    "landing_page_clicks": 18,
-   "lead_form_opens": 44,
+   "lead_form_opens": 45,
    "linkedin_form_leads": 0,
-   "spend_usd": 3223.63,
+   "spend_usd": 3340.32,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "pmo",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1639177674.jpg"
-  },
-  {
-   "ad_name": "leadgen_it_headcount_demo_static",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1643896884",
-    "1647152984",
-    "1646551504",
-    "1657555354",
-    "1647019784",
-    "1657497074",
-    "1644023564"
-   ],
-   "status": "ACTIVE",
-   "impressions": 15281,
-   "clicks": 80,
-   "landing_page_clicks": 9,
-   "lead_form_opens": 51,
-   "linkedin_form_leads": 0,
-   "spend_usd": 3104.55,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "it",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643896884.jpg"
-  },
-  {
-   "ad_name": "leadgen_pmo_P3_goal_gif",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1643264784",
-    "1643916084",
-    "1638432894",
-    "1647143314",
-    "1646560234",
-    "1647114244",
-    "1657476944",
-    "1657593424",
-    "1638230204"
-   ],
-   "status": "ACTIVE",
-   "impressions": 15761,
-   "clicks": 87,
-   "landing_page_clicks": 18,
-   "lead_form_opens": 49,
-   "linkedin_form_leads": 0,
-   "spend_usd": 3090.73,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "GIF",
-   "persona": "pmo",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643264784.gif"
   },
   {
    "ad_name": "leadgen_it_I2_intake_queue_gif",
@@ -864,18 +786,96 @@
     "1657563984"
    ],
    "status": "ACTIVE",
-   "impressions": 18562,
-   "clicks": 100,
+   "impressions": 19559,
+   "clicks": 106,
    "landing_page_clicks": 15,
-   "lead_form_opens": 62,
+   "lead_form_opens": 67,
    "linkedin_form_leads": 0,
-   "spend_usd": 3045.39,
+   "spend_usd": 3241.76,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "GIF",
    "persona": "it",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643867814.gif"
+  },
+  {
+   "ad_name": "leadgen_pmo_P3_goal_gif",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1643264784",
+    "1643916084",
+    "1638432894",
+    "1647143314",
+    "1646560234",
+    "1657476944",
+    "1647114244",
+    "1657593424",
+    "1638230204"
+   ],
+   "status": "ACTIVE",
+   "impressions": 16198,
+   "clicks": 88,
+   "landing_page_clicks": 18,
+   "lead_form_opens": 49,
+   "linkedin_form_leads": 0,
+   "spend_usd": 3202.16,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "GIF",
+   "persona": "pmo",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643264784.gif"
+  },
+  {
+   "ad_name": "leadgen_it_headcount_demo_static",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1643896884",
+    "1647152984",
+    "1646551504",
+    "1657555354",
+    "1647019784",
+    "1657497074",
+    "1644023564"
+   ],
+   "status": "ACTIVE",
+   "impressions": 15605,
+   "clicks": 80,
+   "landing_page_clicks": 9,
+   "lead_form_opens": 51,
+   "linkedin_form_leads": 0,
+   "spend_usd": 3188.59,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "it",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643896884.jpg"
   },
   {
    "ad_name": "leadgen_it_quote_william_automized_demo",
@@ -902,18 +902,56 @@
     "1643954614"
    ],
    "status": "ACTIVE",
-   "impressions": 22574,
-   "clicks": 121,
+   "impressions": 23328,
+   "clicks": 123,
    "landing_page_clicks": 31,
-   "lead_form_opens": 57,
+   "lead_form_opens": 59,
    "linkedin_form_leads": 0,
-   "spend_usd": 2975.87,
+   "spend_usd": 3127.98,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "it",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1651211934.jpg"
+  },
+  {
+   "ad_name": "leadgen_pmo_quote_william_executional_partner_expert",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1643906904",
+    "1646485494",
+    "1647037744",
+    "1651211994",
+    "1657525424",
+    "1657486784",
+    "1643964114"
+   ],
+   "status": "ACTIVE",
+   "impressions": 20657,
+   "clicks": 77,
+   "landing_page_clicks": 39,
+   "lead_form_opens": 21,
+   "linkedin_form_leads": 0,
+   "spend_usd": 3061.95,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "pmo",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643906904.jpg"
   },
   {
    "ad_name": "leadgen_it_I1_tool_sprawl_gif",
@@ -932,20 +970,20 @@
    ],
    "creative_ids": [
     "1647094804",
-    "1643689854",
     "1643944924",
+    "1643689854",
     "1646560204",
     "1647076024",
     "1657612464",
     "1657555444"
    ],
    "status": "ACTIVE",
-   "impressions": 17192,
-   "clicks": 90,
+   "impressions": 17507,
+   "clicks": 91,
    "landing_page_clicks": 21,
-   "lead_form_opens": 44,
+   "lead_form_opens": 45,
    "linkedin_form_leads": 0,
-   "spend_usd": 2926.23,
+   "spend_usd": 3009.23,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -980,18 +1018,56 @@
     "1657467794"
    ],
    "status": "ACTIVE",
-   "impressions": 16099,
-   "clicks": 81,
+   "impressions": 16426,
+   "clicks": 82,
    "landing_page_clicks": 21,
    "lead_form_opens": 40,
    "linkedin_form_leads": 0,
-   "spend_usd": 2882.57,
+   "spend_usd": 2932.24,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "marketing",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1638329234.jpg"
+  },
+  {
+   "ad_name": "leadgen_pmo_quote_william_job_description_demo",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1643867824",
+    "1647104524",
+    "1646485484",
+    "1647076054",
+    "1657535044",
+    "1657670394",
+    "1644061204"
+   ],
+   "status": "ACTIVE",
+   "impressions": 17420,
+   "clicks": 94,
+   "landing_page_clicks": 30,
+   "lead_form_opens": 40,
+   "linkedin_form_leads": 0,
+   "spend_usd": 2908.14,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "pmo",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643867824.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_D3_cross_it_off_static",
@@ -1020,56 +1096,18 @@
     "1657622464"
    ],
    "status": "ACTIVE",
-   "impressions": 16036,
+   "impressions": 16374,
    "clicks": 85,
    "landing_page_clicks": 24,
    "lead_form_opens": 45,
    "linkedin_form_leads": 0,
-   "spend_usd": 2827.89,
+   "spend_usd": 2877.45,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "marketing",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643915984.jpg"
-  },
-  {
-   "ad_name": "leadgen_pmo_quote_william_executional_partner_expert",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1643906904",
-    "1646485494",
-    "1647037744",
-    "1651211994",
-    "1657525424",
-    "1657486784",
-    "1643964114"
-   ],
-   "status": "ACTIVE",
-   "impressions": 19705,
-   "clicks": 74,
-   "landing_page_clicks": 39,
-   "lead_form_opens": 19,
-   "linkedin_form_leads": 0,
-   "spend_usd": 2822.79,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "pmo",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643906904.jpg"
   },
   {
    "ad_name": "leadgen_it_I6_passes_review_static",
@@ -1098,56 +1136,18 @@
     "1657641574"
    ],
    "status": "ACTIVE",
-   "impressions": 13933,
+   "impressions": 14440,
    "clicks": 63,
    "landing_page_clicks": 13,
    "lead_form_opens": 37,
    "linkedin_form_leads": 1,
-   "spend_usd": 2750.87,
+   "spend_usd": 2873.23,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "it",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644023984.jpg"
-  },
-  {
-   "ad_name": "leadgen_pmo_quote_william_job_description_demo",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1643867824",
-    "1646485484",
-    "1647104524",
-    "1647076054",
-    "1657535044",
-    "1657670394",
-    "1644061204"
-   ],
-   "status": "ACTIVE",
-   "impressions": 16580,
-   "clicks": 91,
-   "landing_page_clicks": 30,
-   "lead_form_opens": 37,
-   "linkedin_form_leads": 0,
-   "spend_usd": 2708.75,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "pmo",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643867824.jpg"
   },
   {
    "ad_name": "leadgen_it_I3_ai_guardrails_gif",
@@ -1174,12 +1174,12 @@
     "1657612574"
    ],
    "status": "ACTIVE",
-   "impressions": 13664,
-   "clicks": 84,
+   "impressions": 14206,
+   "clicks": 85,
    "landing_page_clicks": 14,
-   "lead_form_opens": 40,
+   "lead_form_opens": 41,
    "linkedin_form_leads": 1,
-   "spend_usd": 2616.89,
+   "spend_usd": 2778.12,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -1208,16 +1208,16 @@
     "1646534104",
     "1643747934",
     "1647143354",
-    "1657573854",
-    "1657505684"
+    "1657505684",
+    "1657573854"
    ],
    "status": "ACTIVE",
-   "impressions": 14561,
-   "clicks": 92,
+   "impressions": 15176,
+   "clicks": 96,
    "landing_page_clicks": 37,
-   "lead_form_opens": 37,
+   "lead_form_opens": 40,
    "linkedin_form_leads": 0,
-   "spend_usd": 2616.81,
+   "spend_usd": 2748.88,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -1250,56 +1250,18 @@
     "1643964184"
    ],
    "status": "ACTIVE",
-   "impressions": 14791,
+   "impressions": 15337,
    "clicks": 80,
    "landing_page_clicks": 18,
    "lead_form_opens": 46,
    "linkedin_form_leads": 0,
-   "spend_usd": 2423.73,
+   "spend_usd": 2561.62,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "it",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644070004.jpg"
-  },
-  {
-   "ad_name": "leadgen_aimarketing_quote_melinda_dont_bother_demo",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1644023974",
-    "1647019744",
-    "1647076034",
-    "1657525454",
-    "1646407224",
-    "1657457664",
-    "1643887774"
-   ],
-   "status": "ACTIVE",
-   "impressions": 17315,
-   "clicks": 87,
-   "landing_page_clicks": 20,
-   "lead_form_opens": 45,
-   "linkedin_form_leads": 0,
-   "spend_usd": 2399.91,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "marketing",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644023974.jpg"
   },
   {
    "ad_name": "leadgen_it_headcount_expert_static",
@@ -1326,12 +1288,12 @@
     "1643944454"
    ],
    "status": "ACTIVE",
-   "impressions": 15458,
+   "impressions": 15866,
    "clicks": 79,
    "landing_page_clicks": 35,
    "lead_form_opens": 29,
    "linkedin_form_leads": 0,
-   "spend_usd": 2383.59,
+   "spend_usd": 2487.96,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -1364,18 +1326,94 @@
     "1643839634"
    ],
    "status": "ACTIVE",
-   "impressions": 14375,
-   "clicks": 81,
-   "landing_page_clicks": 23,
-   "lead_form_opens": 45,
+   "impressions": 14896,
+   "clicks": 85,
+   "landing_page_clicks": 24,
+   "lead_form_opens": 46,
    "linkedin_form_leads": 1,
-   "spend_usd": 2339.98,
+   "spend_usd": 2466.52,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "it",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644023994.jpg"
+  },
+  {
+   "ad_name": "leadgen_aimarketing_quote_melinda_dont_bother_demo",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1644023974",
+    "1647019744",
+    "1647076034",
+    "1657525454",
+    "1646407224",
+    "1657457664",
+    "1643887774"
+   ],
+   "status": "ACTIVE",
+   "impressions": 17692,
+   "clicks": 90,
+   "landing_page_clicks": 20,
+   "lead_form_opens": 47,
+   "linkedin_form_leads": 0,
+   "spend_usd": 2457.2,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "marketing",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644023974.jpg"
+  },
+  {
+   "ad_name": "leadgen_it_quote_william_automized_expert",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1643974584",
+    "1651239884",
+    "1646329584",
+    "1657622364",
+    "1651182244",
+    "1657583854",
+    "1644003434"
+   ],
+   "status": "ACTIVE",
+   "impressions": 13163,
+   "clicks": 66,
+   "landing_page_clicks": 21,
+   "lead_form_opens": 35,
+   "linkedin_form_leads": 1,
+   "spend_usd": 2302.46,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "it",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643974584.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_M3_workspace_gif",
@@ -1404,12 +1442,12 @@
     "1638210964"
    ],
    "status": "ACTIVE",
-   "impressions": 14889,
+   "impressions": 15154,
    "clicks": 73,
    "landing_page_clicks": 32,
    "lead_form_opens": 29,
    "linkedin_form_leads": 0,
-   "spend_usd": 2254.22,
+   "spend_usd": 2296.77,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -1418,7 +1456,7 @@
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1639148454.gif"
   },
   {
-   "ad_name": "leadgen_it_quote_william_automized_expert",
+   "ad_name": "leadgen_it_quote_william_ai_agent_routes_demo",
    "ad_sets": [
     "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
     "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
@@ -1433,27 +1471,27 @@
     "US"
    ],
    "creative_ids": [
-    "1643974584",
-    "1651239884",
-    "1646329584",
-    "1657622364",
-    "1651182244",
-    "1657583854",
-    "1644003434"
+    "1647162604",
+    "1643848614",
+    "1646495694",
+    "1657651154",
+    "1651192214",
+    "1657670504",
+    "1644003414"
    ],
    "status": "ACTIVE",
-   "impressions": 12675,
-   "clicks": 64,
-   "landing_page_clicks": 21,
-   "lead_form_opens": 35,
-   "linkedin_form_leads": 1,
-   "spend_usd": 2196.76,
+   "impressions": 15757,
+   "clicks": 81,
+   "landing_page_clicks": 12,
+   "lead_form_opens": 49,
+   "linkedin_form_leads": 0,
+   "spend_usd": 2286.55,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "it",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643974584.jpg"
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1647162604.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_M1_budget_static",
@@ -1483,12 +1521,12 @@
     "1632057714"
    ],
    "status": "ACTIVE",
-   "impressions": 12421,
-   "clicks": 47,
-   "landing_page_clicks": 15,
-   "lead_form_opens": 22,
+   "impressions": 12681,
+   "clicks": 50,
+   "landing_page_clicks": 16,
+   "lead_form_opens": 23,
    "linkedin_form_leads": 1,
-   "spend_usd": 2195.11,
+   "spend_usd": 2238.58,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -1520,12 +1558,12 @@
     "1657515554"
    ],
    "status": "ACTIVE",
-   "impressions": 14715,
-   "clicks": 68,
-   "landing_page_clicks": 28,
-   "lead_form_opens": 28,
+   "impressions": 15106,
+   "clicks": 71,
+   "landing_page_clicks": 29,
+   "lead_form_opens": 29,
    "linkedin_form_leads": 0,
-   "spend_usd": 2181.28,
+   "spend_usd": 2233.33,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -1534,12 +1572,12 @@
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1646523384.jpg"
   },
   {
-   "ad_name": "leadgen_it_quote_william_ai_agent_routes_demo",
+   "ad_name": "leadgen_pmo_O5_projects_strategy_static",
    "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
+    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
    ],
    "lead_types": [
     "Up market"
@@ -1549,27 +1587,29 @@
     "US"
    ],
    "creative_ids": [
-    "1647162604",
-    "1643848614",
-    "1646495694",
-    "1657651154",
-    "1651192214",
-    "1657670504",
-    "1644003414"
+    "1644003894",
+    "1643236404",
+    "1638540084",
+    "1647019764",
+    "1646329634",
+    "1657631704",
+    "1647037774",
+    "1638210994",
+    "1657593404"
    ],
    "status": "ACTIVE",
-   "impressions": 15149,
-   "clicks": 78,
-   "landing_page_clicks": 12,
-   "lead_form_opens": 47,
+   "impressions": 12230,
+   "clicks": 57,
+   "landing_page_clicks": 11,
+   "lead_form_opens": 26,
    "linkedin_form_leads": 0,
-   "spend_usd": 2155.82,
+   "spend_usd": 2197.05,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
-   "persona": "it",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1647162604.jpg"
+   "persona": "pmo",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644003894.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_M2_strategy_gif",
@@ -1588,8 +1628,8 @@
    ],
    "creative_ids": [
     "1638395194",
-    "1643323994",
     "1643896794",
+    "1643323994",
     "1651201954",
     "1646514714",
     "1657573594",
@@ -1598,18 +1638,58 @@
     "1657486834"
    ],
    "status": "ACTIVE",
-   "impressions": 12778,
-   "clicks": 67,
+   "impressions": 13092,
+   "clicks": 68,
    "landing_page_clicks": 18,
-   "lead_form_opens": 31,
+   "lead_form_opens": 32,
    "linkedin_form_leads": 0,
-   "spend_usd": 2144.05,
+   "spend_usd": 2194.54,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "GIF",
    "persona": "marketing",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1638395194.gif"
+  },
+  {
+   "ad_name": "leadgen_pmo_P2_admin_gif",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1643916094",
+    "1643275454",
+    "1651192174",
+    "1646570164",
+    "1638472404",
+    "1647104544",
+    "1657641274",
+    "1657515434",
+    "1638191484"
+   ],
+   "status": "ACTIVE",
+   "impressions": 13031,
+   "clicks": 64,
+   "landing_page_clicks": 23,
+   "lead_form_opens": 26,
+   "linkedin_form_leads": 1,
+   "spend_usd": 2172.69,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "GIF",
+   "persona": "pmo",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643916094.gif"
   },
   {
    "ad_name": "leadgen_aimarketing_M2_strategy_static",
@@ -1638,12 +1718,12 @@
     "1657603334"
    ],
    "status": "ACTIVE",
-   "impressions": 13192,
-   "clicks": 69,
+   "impressions": 13499,
+   "clicks": 70,
    "landing_page_clicks": 28,
    "lead_form_opens": 24,
    "linkedin_form_leads": 0,
-   "spend_usd": 2100.66,
+   "spend_usd": 2150.2,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -1676,98 +1756,18 @@
     "1643915524"
    ],
    "status": "ACTIVE",
-   "impressions": 13070,
-   "clicks": 70,
+   "impressions": 13472,
+   "clicks": 71,
    "landing_page_clicks": 24,
-   "lead_form_opens": 30,
+   "lead_form_opens": 31,
    "linkedin_form_leads": 1,
-   "spend_usd": 2057.21,
+   "spend_usd": 2109.85,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "pmo",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643944954.jpg"
-  },
-  {
-   "ad_name": "leadgen_pmo_O5_projects_strategy_static",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1644003894",
-    "1643236404",
-    "1638540084",
-    "1647019764",
-    "1646329634",
-    "1657631704",
-    "1647037774",
-    "1638210994",
-    "1657593404"
-   ],
-   "status": "ACTIVE",
-   "impressions": 11712,
-   "clicks": 51,
-   "landing_page_clicks": 10,
-   "lead_form_opens": 22,
-   "linkedin_form_leads": 0,
-   "spend_usd": 2054.46,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "pmo",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644003894.jpg"
-  },
-  {
-   "ad_name": "leadgen_pmo_P2_admin_gif",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1643916094",
-    "1643275454",
-    "1651192174",
-    "1646570164",
-    "1638472404",
-    "1647104544",
-    "1657641274",
-    "1657515434",
-    "1638191484"
-   ],
-   "status": "ACTIVE",
-   "impressions": 12407,
-   "clicks": 62,
-   "landing_page_clicks": 23,
-   "lead_form_opens": 25,
-   "linkedin_form_leads": 1,
-   "spend_usd": 2029.06,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "GIF",
-   "persona": "pmo",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643916094.gif"
   },
   {
    "ad_name": "leadgen_it_I3_ai_guardrails_static",
@@ -1796,12 +1796,12 @@
     "1638220944"
    ],
    "status": "ACTIVE",
-   "impressions": 10218,
-   "clicks": 45,
+   "impressions": 10682,
+   "clicks": 51,
    "landing_page_clicks": 10,
-   "lead_form_opens": 20,
+   "lead_form_opens": 25,
    "linkedin_form_leads": 0,
-   "spend_usd": 1961.76,
+   "spend_usd": 2058.68,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -1834,56 +1834,18 @@
     "1643915554"
    ],
    "status": "ACTIVE",
-   "impressions": 12272,
-   "clicks": 64,
+   "impressions": 12734,
+   "clicks": 66,
    "landing_page_clicks": 23,
-   "lead_form_opens": 30,
+   "lead_form_opens": 31,
    "linkedin_form_leads": 0,
-   "spend_usd": 1913.44,
+   "spend_usd": 2031.0,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "it",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644033794.jpg"
-  },
-  {
-   "ad_name": "leadgen_it_quote_matt_working_for_you_dark_demo",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1644069994",
-    "1646329614",
-    "1651221734",
-    "1657573654",
-    "1647143324",
-    "1657651274",
-    "1643848204"
-   ],
-   "status": "ACTIVE",
-   "impressions": 11771,
-   "clicks": 61,
-   "landing_page_clicks": 25,
-   "lead_form_opens": 27,
-   "linkedin_form_leads": 1,
-   "spend_usd": 1907.51,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "it",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644069994.jpg"
   },
   {
    "ad_name": "leadgen_it_quote_matt_working_for_you_dark_expert",
@@ -1910,18 +1872,56 @@
     "1644013284"
    ],
    "status": "ACTIVE",
-   "impressions": 12489,
-   "clicks": 65,
+   "impressions": 12938,
+   "clicks": 67,
    "landing_page_clicks": 23,
-   "lead_form_opens": 26,
+   "lead_form_opens": 28,
    "linkedin_form_leads": 1,
-   "spend_usd": 1884.33,
+   "spend_usd": 1986.9,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "it",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643888304.jpg"
+  },
+  {
+   "ad_name": "leadgen_it_quote_matt_working_for_you_dark_demo",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-it-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-it-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1644069994",
+    "1646329614",
+    "1651221734",
+    "1657573654",
+    "1647143324",
+    "1657651274",
+    "1643848204"
+   ],
+   "status": "ACTIVE",
+   "impressions": 12124,
+   "clicks": 62,
+   "landing_page_clicks": 25,
+   "lead_form_opens": 28,
+   "linkedin_form_leads": 1,
+   "spend_usd": 1986.54,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "it",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644069994.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_quote_melinda_know_where_expert",
@@ -1941,101 +1941,25 @@
    "creative_ids": [
     "1643916034",
     "1646514724",
-    "1647132974",
     "1647047364",
+    "1647132974",
     "1657525484",
     "1657563904",
     "1643964144"
    ],
    "status": "ACTIVE",
-   "impressions": 14220,
-   "clicks": 76,
+   "impressions": 14603,
+   "clicks": 77,
    "landing_page_clicks": 42,
-   "lead_form_opens": 23,
+   "lead_form_opens": 24,
    "linkedin_form_leads": 0,
-   "spend_usd": 1849.0,
+   "spend_usd": 1906.33,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "marketing",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643916034.jpg"
-  },
-  {
-   "ad_name": "leadgen_aimarketing_quote_shirley_stakeholders_expert",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1643984154",
-    "1646378074",
-    "1647019724",
-    "1647066364",
-    "1657573564",
-    "1657467764",
-    "1643867284"
-   ],
-   "status": "ACTIVE",
-   "impressions": 13195,
-   "clicks": 77,
-   "landing_page_clicks": 36,
-   "lead_form_opens": 29,
-   "linkedin_form_leads": 0,
-   "spend_usd": 1824.3,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "marketing",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643984154.jpg"
-  },
-  {
-   "ad_name": "leadgen_pmo_quote_shirley_visibility_expert",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1643984194",
-    "1647153014",
-    "1646378184",
-    "1647076044",
-    "1657573494",
-    "1657515414",
-    "1643867234"
-   ],
-   "status": "ACTIVE",
-   "impressions": 13005,
-   "clicks": 66,
-   "landing_page_clicks": 28,
-   "lead_form_opens": 29,
-   "linkedin_form_leads": 0,
-   "spend_usd": 1813.42,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "pmo",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643984194.jpg"
   },
   {
    "ad_name": "leadgen_it_helpdesk_expert_static",
@@ -2061,18 +1985,56 @@
     "1657545264"
    ],
    "status": "ACTIVE",
-   "impressions": 11188,
-   "clicks": 54,
+   "impressions": 11595,
+   "clicks": 56,
    "landing_page_clicks": 24,
-   "lead_form_opens": 14,
+   "lead_form_opens": 15,
    "linkedin_form_leads": 0,
-   "spend_usd": 1798.88,
+   "spend_usd": 1891.82,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "it",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1646435664.jpg"
+  },
+  {
+   "ad_name": "leadgen_aimarketing_quote_shirley_stakeholders_expert",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1643984154",
+    "1646378074",
+    "1647019724",
+    "1657573564",
+    "1647066364",
+    "1657467764",
+    "1643867284"
+   ],
+   "status": "ACTIVE",
+   "impressions": 13541,
+   "clicks": 79,
+   "landing_page_clicks": 36,
+   "lead_form_opens": 30,
+   "linkedin_form_leads": 0,
+   "spend_usd": 1883.8,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "marketing",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643984154.jpg"
   },
   {
    "ad_name": "leadgen_pmo_quote_william_strategic_role_demo",
@@ -2099,18 +2061,56 @@
     "1643935244"
    ],
    "status": "ACTIVE",
-   "impressions": 13101,
-   "clicks": 69,
+   "impressions": 13497,
+   "clicks": 70,
    "landing_page_clicks": 26,
    "lead_form_opens": 28,
    "linkedin_form_leads": 0,
-   "spend_usd": 1786.26,
+   "spend_usd": 1843.23,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "pmo",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1644033824.jpg"
+  },
+  {
+   "ad_name": "leadgen_pmo_quote_shirley_visibility_expert",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1643984194",
+    "1647153014",
+    "1646378184",
+    "1647076044",
+    "1657573494",
+    "1657515414",
+    "1643867234"
+   ],
+   "status": "PAUSED",
+   "impressions": 13048,
+   "clicks": 66,
+   "landing_page_clicks": 28,
+   "lead_form_opens": 29,
+   "linkedin_form_leads": 0,
+   "spend_usd": 1819.04,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "pmo",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643984194.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_quote_shirley_stakeholders_demo",
@@ -2137,18 +2137,56 @@
     "1643993624"
    ],
    "status": "ACTIVE",
-   "impressions": 12088,
-   "clicks": 65,
+   "impressions": 12426,
+   "clicks": 69,
    "landing_page_clicks": 38,
    "lead_form_opens": 20,
    "linkedin_form_leads": 0,
-   "spend_usd": 1736.34,
+   "spend_usd": 1790.11,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "marketing",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1646551484.jpg"
+  },
+  {
+   "ad_name": "leadgen_aimarketing_quote_shirley_calendar_expert",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1643925344",
+    "1647037734",
+    "1646407184",
+    "1657555254",
+    "1651211974",
+    "1657535304",
+    "1643877374"
+   ],
+   "status": "ACTIVE",
+   "impressions": 12724,
+   "clicks": 65,
+   "landing_page_clicks": 19,
+   "lead_form_opens": 29,
+   "linkedin_form_leads": 1,
+   "spend_usd": 1772.41,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "marketing",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643925344.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_M1_budget_gif",
@@ -2177,93 +2215,18 @@
     "1657467804"
    ],
    "status": "ACTIVE",
-   "impressions": 11305,
-   "clicks": 49,
+   "impressions": 11559,
+   "clicks": 52,
    "landing_page_clicks": 19,
-   "lead_form_opens": 18,
+   "lead_form_opens": 19,
    "linkedin_form_leads": 0,
-   "spend_usd": 1727.13,
+   "spend_usd": 1770.0,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "GIF",
    "persona": "marketing",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643877894.gif"
-  },
-  {
-   "ad_name": "leadgen_aimarketing_quote_shirley_calendar_expert",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1643925344",
-    "1647037734",
-    "1646407184",
-    "1657555254",
-    "1651211974",
-    "1657535304",
-    "1643877374"
-   ],
-   "status": "ACTIVE",
-   "impressions": 12351,
-   "clicks": 64,
-   "landing_page_clicks": 19,
-   "lead_form_opens": 28,
-   "linkedin_form_leads": 1,
-   "spend_usd": 1712.73,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "marketing",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643925344.jpg"
-  },
-  {
-   "ad_name": "leadgen_aimarketing_execution_demo_static",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1646514144",
-    "1651182294",
-    "1646514774",
-    "1657670274",
-    "1647123834",
-    "1657545184"
-   ],
-   "status": "ACTIVE",
-   "impressions": 12077,
-   "clicks": 49,
-   "landing_page_clicks": 22,
-   "lead_form_opens": 20,
-   "linkedin_form_leads": 0,
-   "spend_usd": 1617.35,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "marketing",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1646514144.jpg"
   },
   {
    "ad_name": "leadgen_pmo_quote_shirley_visibility_demo",
@@ -2284,18 +2247,18 @@
     "1643935794",
     "1651192184",
     "1646368754",
-    "1647123844",
     "1657603134",
+    "1647123844",
     "1657651174",
     "1643906414"
    ],
    "status": "ACTIVE",
-   "impressions": 10467,
-   "clicks": 46,
+   "impressions": 11144,
+   "clicks": 52,
    "landing_page_clicks": 17,
-   "lead_form_opens": 19,
+   "lead_form_opens": 22,
    "linkedin_form_leads": 0,
-   "spend_usd": 1574.52,
+   "spend_usd": 1741.17,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -2330,18 +2293,55 @@
     "1632127294"
    ],
    "status": "ACTIVE",
-   "impressions": 9845,
-   "clicks": 32,
+   "impressions": 10347,
+   "clicks": 33,
    "landing_page_clicks": 10,
-   "lead_form_opens": 16,
+   "lead_form_opens": 17,
    "linkedin_form_leads": 0,
-   "spend_usd": 1574.47,
+   "spend_usd": 1707.49,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "pmo",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1643935744.jpg"
+  },
+  {
+   "ad_name": "leadgen_aimarketing_execution_demo_static",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-marketing-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-marketing-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1646514144",
+    "1651182294",
+    "1646514774",
+    "1657670274",
+    "1647123834",
+    "1657545184"
+   ],
+   "status": "ACTIVE",
+   "impressions": 12396,
+   "clicks": 49,
+   "landing_page_clicks": 22,
+   "lead_form_opens": 20,
+   "linkedin_form_leads": 0,
+   "spend_usd": 1666.72,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "marketing",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1646514144.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_quote_melinda_dont_bother_expert",
@@ -2368,12 +2368,12 @@
     "1644061274"
    ],
    "status": "ACTIVE",
-   "impressions": 11314,
-   "clicks": 60,
+   "impressions": 11759,
+   "clicks": 64,
    "landing_page_clicks": 30,
-   "lead_form_opens": 25,
+   "lead_form_opens": 26,
    "linkedin_form_leads": 0,
-   "spend_usd": 1509.69,
+   "spend_usd": 1573.41,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -2405,12 +2405,12 @@
     "1657447684"
    ],
    "status": "ACTIVE",
-   "impressions": 9787,
-   "clicks": 44,
+   "impressions": 10154,
+   "clicks": 46,
    "landing_page_clicks": 19,
-   "lead_form_opens": 18,
+   "lead_form_opens": 19,
    "linkedin_form_leads": 0,
-   "spend_usd": 1440.56,
+   "spend_usd": 1549.0,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -2442,12 +2442,12 @@
     "1657573734"
    ],
    "status": "ACTIVE",
-   "impressions": 10720,
-   "clicks": 50,
+   "impressions": 11118,
+   "clicks": 53,
    "landing_page_clicks": 30,
-   "lead_form_opens": 11,
+   "lead_form_opens": 13,
    "linkedin_form_leads": 0,
-   "spend_usd": 1428.45,
+   "spend_usd": 1538.95,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -2479,12 +2479,12 @@
     "1657535244"
    ],
    "status": "ACTIVE",
-   "impressions": 9597,
-   "clicks": 50,
+   "impressions": 10069,
+   "clicks": 52,
    "landing_page_clicks": 22,
-   "lead_form_opens": 18,
+   "lead_form_opens": 19,
    "linkedin_form_leads": 0,
-   "spend_usd": 1372.2,
+   "spend_usd": 1505.8,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -2517,12 +2517,12 @@
     "1643896274"
    ],
    "status": "ACTIVE",
-   "impressions": 10099,
-   "clicks": 51,
+   "impressions": 10357,
+   "clicks": 52,
    "landing_page_clicks": 34,
-   "lead_form_opens": 13,
+   "lead_form_opens": 14,
    "linkedin_form_leads": 0,
-   "spend_usd": 1340.61,
+   "spend_usd": 1376.91,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -2554,18 +2554,55 @@
     "1657632044"
    ],
    "status": "ACTIVE",
-   "impressions": 10232,
-   "clicks": 55,
+   "impressions": 10615,
+   "clicks": 57,
    "landing_page_clicks": 20,
-   "lead_form_opens": 21,
+   "lead_form_opens": 22,
    "linkedin_form_leads": 0,
-   "spend_usd": 1308.57,
+   "spend_usd": 1361.66,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "marketing",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1646435644.jpg"
+  },
+  {
+   "ad_name": "leadgen_pmo_chasing_expert_static",
+   "ad_sets": [
+    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
+    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
+    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "GB",
+    "US"
+   ],
+   "creative_ids": [
+    "1646550894",
+    "1646560264",
+    "1647114214",
+    "1647143414",
+    "1657476954",
+    "1657641414"
+   ],
+   "status": "ACTIVE",
+   "impressions": 8827,
+   "clicks": 49,
+   "landing_page_clicks": 27,
+   "lead_form_opens": 14,
+   "linkedin_form_leads": 1,
+   "spend_usd": 1358.05,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "pmo",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1646550894.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_brief_demo_static",
@@ -2591,55 +2628,18 @@
     "1657593504"
    ],
    "status": "ACTIVE",
-   "impressions": 10051,
-   "clicks": 39,
+   "impressions": 10501,
+   "clicks": 40,
    "landing_page_clicks": 11,
-   "lead_form_opens": 15,
+   "lead_form_opens": 16,
    "linkedin_form_leads": 0,
-   "spend_usd": 1292.57,
+   "spend_usd": 1355.6,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "marketing",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1646435624.jpg"
-  },
-  {
-   "ad_name": "leadgen_pmo_chasing_expert_static",
-   "ad_sets": [
-    "gb-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "gb-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket",
-    "us-en-prm-work_mgmt-lead_gen-banner-pmo-upmarket",
-    "us-en-prm-work_mgmt-lp-banner-pmo-lead_gen-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "GB",
-    "US"
-   ],
-   "creative_ids": [
-    "1646550894",
-    "1646560264",
-    "1647143414",
-    "1647114214",
-    "1657476954",
-    "1657641414"
-   ],
-   "status": "ACTIVE",
-   "impressions": 8559,
-   "clicks": 47,
-   "landing_page_clicks": 27,
-   "lead_form_opens": 12,
-   "linkedin_form_leads": 1,
-   "spend_usd": 1274.96,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "pmo",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1646550894.jpg"
   },
   {
    "ad_name": "leadgen_aimarketing_quote_shirley_calendar_demo",
@@ -2666,12 +2666,12 @@
     "1643983614"
    ],
    "status": "ACTIVE",
-   "impressions": 9132,
-   "clicks": 39,
+   "impressions": 9406,
+   "clicks": 40,
    "landing_page_clicks": 19,
-   "lead_form_opens": 15,
+   "lead_form_opens": 16,
    "linkedin_form_leads": 0,
-   "spend_usd": 1188.59,
+   "spend_usd": 1233.95,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -2698,12 +2698,12 @@
     "1651816914"
    ],
    "status": "ACTIVE",
-   "impressions": 19819,
-   "clicks": 9,
-   "landing_page_clicks": 4,
+   "impressions": 20178,
+   "clicks": 11,
+   "landing_page_clicks": 6,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 409.7,
+   "spend_usd": 416.78,
    "cta": [],
    "format": "Static",
    "persona": "skills",
@@ -2728,12 +2728,12 @@
     "1651934074"
    ],
    "status": "ACTIVE",
-   "impressions": 18295,
+   "impressions": 18749,
    "clicks": 16,
    "landing_page_clicks": 9,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 362.87,
+   "spend_usd": 372.56,
    "cta": [],
    "format": "Static",
    "persona": "skills",
@@ -2758,12 +2758,12 @@
     "1651962604"
    ],
    "status": "ACTIVE",
-   "impressions": 17934,
-   "clicks": 21,
-   "landing_page_clicks": 14,
+   "impressions": 18312,
+   "clicks": 23,
+   "landing_page_clicks": 15,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 359.43,
+   "spend_usd": 367.0,
    "cta": [],
    "format": "Static",
    "persona": "skills",
@@ -2788,12 +2788,12 @@
     "1651953344"
    ],
    "status": "ACTIVE",
-   "impressions": 17088,
+   "impressions": 17450,
    "clicks": 12,
    "landing_page_clicks": 9,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 343.71,
+   "spend_usd": 351.41,
    "cta": [],
    "format": "Static",
    "persona": "skills",
@@ -2818,12 +2818,12 @@
     "1651943164"
    ],
    "status": "ACTIVE",
-   "impressions": 16635,
+   "impressions": 16952,
    "clicks": 16,
    "landing_page_clicks": 10,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 332.82,
+   "spend_usd": 339.09,
    "cta": [],
    "format": "GIF",
    "persona": "skills",
@@ -2848,12 +2848,12 @@
     "1651788434"
    ],
    "status": "ACTIVE",
-   "impressions": 15553,
+   "impressions": 15853,
    "clicks": 18,
    "landing_page_clicks": 10,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 304.21,
+   "spend_usd": 310.03,
    "cta": [],
    "format": "Static",
    "persona": "skills",
@@ -2878,12 +2878,12 @@
     "1651845504"
    ],
    "status": "ACTIVE",
-   "impressions": 15016,
+   "impressions": 15306,
    "clicks": 15,
    "landing_page_clicks": 8,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 302.91,
+   "spend_usd": 308.71,
    "cta": [],
    "format": "Static",
    "persona": "skills",
@@ -2908,12 +2908,12 @@
     "1651894934"
    ],
    "status": "ACTIVE",
-   "impressions": 15147,
-   "clicks": 18,
-   "landing_page_clicks": 11,
+   "impressions": 15413,
+   "clicks": 19,
+   "landing_page_clicks": 12,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 299.32,
+   "spend_usd": 305.22,
    "cta": [],
    "format": "GIF",
    "persona": "skills",
@@ -2938,12 +2938,12 @@
     "1651972554"
    ],
    "status": "ACTIVE",
-   "impressions": 14925,
-   "clicks": 20,
+   "impressions": 15195,
+   "clicks": 21,
    "landing_page_clicks": 10,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 294.81,
+   "spend_usd": 300.6,
    "cta": [],
    "format": "GIF",
    "persona": "skills",
@@ -2968,12 +2968,12 @@
     "1651807244"
    ],
    "status": "ACTIVE",
-   "impressions": 13556,
+   "impressions": 13829,
    "clicks": 16,
    "landing_page_clicks": 8,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 269.89,
+   "spend_usd": 275.8,
    "cta": [],
    "format": "Static",
    "persona": "skills",
@@ -2993,19 +2993,47 @@
    "creative_ids": [
     "1654503314"
    ],
-   "status": "ACTIVE",
-   "impressions": 1376,
+   "status": "PAUSED",
+   "impressions": 1411,
    "clicks": 5,
    "landing_page_clicks": 0,
    "lead_form_opens": 5,
    "linkedin_form_leads": 0,
-   "spend_usd": 262.69,
+   "spend_usd": 269.91,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "general",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654503314.jpg"
+  },
+  {
+   "ad_name": "leadgen_generic_quote_shirley_updated_live_demo",
+   "ad_sets": [
+    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "US"
+   ],
+   "creative_ids": [
+    "1654475324"
+   ],
+   "status": "PAUSED",
+   "impressions": 1480,
+   "clicks": 7,
+   "landing_page_clicks": 0,
+   "lead_form_opens": 3,
+   "linkedin_form_leads": 0,
+   "spend_usd": 268.38,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "general",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654475324.jpg"
   },
   {
    "ad_name": "one-place_split_purple_static",
@@ -3026,44 +3054,16 @@
     "1651934344"
    ],
    "status": "ACTIVE",
-   "impressions": 13138,
-   "clicks": 13,
-   "landing_page_clicks": 11,
+   "impressions": 13428,
+   "clicks": 14,
+   "landing_page_clicks": 12,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 262.02,
+   "spend_usd": 268.07,
    "cta": [],
    "format": "Static",
    "persona": "skills",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1652055254.jpg"
-  },
-  {
-   "ad_name": "leadgen_generic_quote_shirley_updated_live_demo",
-   "ad_sets": [
-    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "US"
-   ],
-   "creative_ids": [
-    "1654475324"
-   ],
-   "status": "ACTIVE",
-   "impressions": 1448,
-   "clicks": 7,
-   "landing_page_clicks": 0,
-   "lead_form_opens": 3,
-   "linkedin_form_leads": 0,
-   "spend_usd": 261.22,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "general",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654475324.jpg"
   },
   {
    "ad_name": "agent_general_generic_emotional_approvals_static",
@@ -3084,12 +3084,12 @@
     "1651894344"
    ],
    "status": "ACTIVE",
-   "impressions": 12718,
+   "impressions": 13045,
    "clicks": 19,
    "landing_page_clicks": 11,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 256.8,
+   "spend_usd": 263.24,
    "cta": [],
    "format": "Static",
    "persona": "skills",
@@ -3114,12 +3114,12 @@
     "1651827164"
    ],
    "status": "ACTIVE",
-   "impressions": 12362,
+   "impressions": 12628,
    "clicks": 11,
    "landing_page_clicks": 7,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 255.04,
+   "spend_usd": 260.47,
    "cta": [],
    "format": "Static",
    "persona": "skills",
@@ -3144,12 +3144,12 @@
     "1651934044"
    ],
    "status": "ACTIVE",
-   "impressions": 12397,
+   "impressions": 12631,
    "clicks": 9,
    "landing_page_clicks": 8,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 248.1,
+   "spend_usd": 252.79,
    "cta": [],
    "format": "Static",
    "persona": "skills",
@@ -3169,19 +3169,47 @@
    "creative_ids": [
     "1654560974"
    ],
-   "status": "ACTIVE",
-   "impressions": 1268,
+   "status": "PAUSED",
+   "impressions": 1307,
    "clicks": 10,
    "landing_page_clicks": 0,
    "lead_form_opens": 3,
    "linkedin_form_leads": 0,
-   "spend_usd": 241.61,
+   "spend_usd": 247.16,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "general",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654560974.jpg"
+  },
+  {
+   "ad_name": "leadgen_generic_quote_shirley_updated_live_expert",
+   "ad_sets": [
+    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "US"
+   ],
+   "creative_ids": [
+    "1654551274"
+   ],
+   "status": "PAUSED",
+   "impressions": 1267,
+   "clicks": 7,
+   "landing_page_clicks": 0,
+   "lead_form_opens": 4,
+   "linkedin_form_leads": 0,
+   "spend_usd": 241.14,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "general",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654551274.jpg"
   },
   {
    "ad_name": "gazillion_ai-reassign_dark_static",
@@ -3202,44 +3230,16 @@
     "1651905194"
    ],
    "status": "ACTIVE",
-   "impressions": 11592,
+   "impressions": 11869,
    "clicks": 14,
    "landing_page_clicks": 8,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 233.47,
+   "spend_usd": 239.16,
    "cta": [],
    "format": "Static",
    "persona": "skills",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1652142404.jpg"
-  },
-  {
-   "ad_name": "leadgen_generic_quote_shirley_updated_live_expert",
-   "ad_sets": [
-    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "US"
-   ],
-   "creative_ids": [
-    "1654551274"
-   ],
-   "status": "ACTIVE",
-   "impressions": 1235,
-   "clicks": 7,
-   "landing_page_clicks": 0,
-   "lead_form_opens": 4,
-   "linkedin_form_leads": 0,
-   "spend_usd": 233.21,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "general",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654551274.jpg"
   },
   {
    "ad_name": "use_case_board_gif",
@@ -3260,12 +3260,12 @@
     "1651855714"
    ],
    "status": "ACTIVE",
-   "impressions": 10767,
+   "impressions": 10970,
    "clicks": 9,
    "landing_page_clicks": 6,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 230.07,
+   "spend_usd": 234.35,
    "cta": [],
    "format": "GIF",
    "persona": "skills",
@@ -3285,19 +3285,47 @@
    "creative_ids": [
     "1654389434"
    ],
-   "status": "ACTIVE",
-   "impressions": 1210,
+   "status": "PAUSED",
+   "impressions": 1232,
    "clicks": 7,
    "landing_page_clicks": 0,
    "lead_form_opens": 5,
    "linkedin_form_leads": 0,
-   "spend_usd": 226.83,
+   "spend_usd": 231.48,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "general",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654389434.jpg"
+  },
+  {
+   "ad_name": "leadgen_generic_last_tool_demo_gif",
+   "ad_sets": [
+    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "US"
+   ],
+   "creative_ids": [
+    "1654409354"
+   ],
+   "status": "PAUSED",
+   "impressions": 1164,
+   "clicks": 11,
+   "landing_page_clicks": 0,
+   "lead_form_opens": 8,
+   "linkedin_form_leads": 0,
+   "spend_usd": 228.03,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "GIF",
+   "persona": "general",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654409354.gif"
   },
   {
    "ad_name": "agent_aimarketing_generic_emotional_signature_static",
@@ -3318,44 +3346,16 @@
     "1651933674"
    ],
    "status": "ACTIVE",
-   "impressions": 11228,
+   "impressions": 11448,
    "clicks": 9,
    "landing_page_clicks": 6,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 221.56,
+   "spend_usd": 225.91,
    "cta": [],
    "format": "Static",
    "persona": "marketing",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1652016094.jpg"
-  },
-  {
-   "ad_name": "leadgen_generic_last_tool_demo_gif",
-   "ad_sets": [
-    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "US"
-   ],
-   "creative_ids": [
-    "1654409354"
-   ],
-   "status": "ACTIVE",
-   "impressions": 1123,
-   "clicks": 11,
-   "landing_page_clicks": 0,
-   "lead_form_opens": 8,
-   "linkedin_form_leads": 0,
-   "spend_usd": 220.72,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "GIF",
-   "persona": "general",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654409354.gif"
   },
   {
    "ad_name": "still-debating_250k_flip_gif",
@@ -3376,44 +3376,16 @@
     "1651934364"
    ],
    "status": "ACTIVE",
-   "impressions": 10779,
+   "impressions": 11073,
    "clicks": 10,
    "landing_page_clicks": 8,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 211.51,
+   "spend_usd": 217.42,
    "cta": [],
    "format": "GIF",
    "persona": "skills",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1651989584.gif"
-  },
-  {
-   "ad_name": "leadgen_generic_last_tool_demo_static",
-   "ad_sets": [
-    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "US"
-   ],
-   "creative_ids": [
-    "1654475314"
-   ],
-   "status": "ACTIVE",
-   "impressions": 1118,
-   "clicks": 8,
-   "landing_page_clicks": 0,
-   "lead_form_opens": 8,
-   "linkedin_form_leads": 0,
-   "spend_usd": 210.32,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "general",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654475314.jpg"
   },
   {
    "ad_name": "leadgen_generic_last_tool_expert_gif",
@@ -3429,19 +3401,47 @@
    "creative_ids": [
     "1654447074"
    ],
-   "status": "ACTIVE",
-   "impressions": 1076,
+   "status": "PAUSED",
+   "impressions": 1107,
    "clicks": 7,
    "landing_page_clicks": 0,
    "lead_form_opens": 5,
    "linkedin_form_leads": 0,
-   "spend_usd": 208.73,
+   "spend_usd": 214.63,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "GIF",
    "persona": "general",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654447074.gif"
+  },
+  {
+   "ad_name": "leadgen_generic_last_tool_demo_static",
+   "ad_sets": [
+    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "US"
+   ],
+   "creative_ids": [
+    "1654475314"
+   ],
+   "status": "PAUSED",
+   "impressions": 1135,
+   "clicks": 8,
+   "landing_page_clicks": 0,
+   "lead_form_opens": 8,
+   "linkedin_form_leads": 0,
+   "spend_usd": 214.25,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "general",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654475314.jpg"
   },
   {
    "ad_name": "leadgen_generic_one_platform_expert_static",
@@ -3457,47 +3457,19 @@
    "creative_ids": [
     "1654398934"
    ],
-   "status": "ACTIVE",
-   "impressions": 1016,
+   "status": "PAUSED",
+   "impressions": 1057,
    "clicks": 6,
    "landing_page_clicks": 0,
    "lead_form_opens": 3,
    "linkedin_form_leads": 0,
-   "spend_usd": 204.07,
+   "spend_usd": 210.88,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "general",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654398934.jpg"
-  },
-  {
-   "ad_name": "leadgen_generic_one_platform_demo_static",
-   "ad_sets": [
-    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "US"
-   ],
-   "creative_ids": [
-    "1654580824"
-   ],
-   "status": "ACTIVE",
-   "impressions": 980,
-   "clicks": 3,
-   "landing_page_clicks": 0,
-   "lead_form_opens": 1,
-   "linkedin_form_leads": 0,
-   "spend_usd": 202.67,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "general",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654580824.jpg"
   },
   {
    "ad_name": "leadgen_generic_too_many_tools_demo_static",
@@ -3513,19 +3485,47 @@
    "creative_ids": [
     "1654379764"
    ],
-   "status": "ACTIVE",
-   "impressions": 1018,
-   "clicks": 5,
+   "status": "PAUSED",
+   "impressions": 1054,
+   "clicks": 7,
    "landing_page_clicks": 0,
    "lead_form_opens": 4,
    "linkedin_form_leads": 0,
-   "spend_usd": 199.67,
+   "spend_usd": 206.76,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "general",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654379764.jpg"
+  },
+  {
+   "ad_name": "leadgen_generic_one_platform_demo_static",
+   "ad_sets": [
+    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "US"
+   ],
+   "creative_ids": [
+    "1654580824"
+   ],
+   "status": "PAUSED",
+   "impressions": 1001,
+   "clicks": 3,
+   "landing_page_clicks": 0,
+   "lead_form_opens": 1,
+   "linkedin_form_leads": 0,
+   "spend_usd": 205.68,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "general",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654580824.jpg"
   },
   {
    "ad_name": "leadgen_generic_last_tool_expert_static",
@@ -3541,19 +3541,47 @@
    "creative_ids": [
     "1654541654"
    ],
-   "status": "ACTIVE",
-   "impressions": 974,
+   "status": "PAUSED",
+   "impressions": 992,
    "clicks": 5,
    "landing_page_clicks": 0,
    "lead_form_opens": 4,
    "linkedin_form_leads": 0,
-   "spend_usd": 199.11,
+   "spend_usd": 202.06,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "general",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654541654.jpg"
+  },
+  {
+   "ad_name": "leadgen_generic_quote_william_workflows_expert",
+   "ad_sets": [
+    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "US"
+   ],
+   "creative_ids": [
+    "1654389444"
+   ],
+   "status": "PAUSED",
+   "impressions": 1036,
+   "clicks": 9,
+   "landing_page_clicks": 0,
+   "lead_form_opens": 6,
+   "linkedin_form_leads": 0,
+   "spend_usd": 199.07,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "general",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654389444.jpg"
   },
   {
    "ad_name": "gazillion_ai-reassign_lavender_static",
@@ -3574,44 +3602,16 @@
     "1651972514"
    ],
    "status": "ACTIVE",
-   "impressions": 9527,
+   "impressions": 9822,
    "clicks": 7,
    "landing_page_clicks": 6,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 192.94,
+   "spend_usd": 198.97,
    "cta": [],
    "format": "Static",
    "persona": "skills",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1652103324.jpg"
-  },
-  {
-   "ad_name": "leadgen_generic_quote_william_workflows_expert",
-   "ad_sets": [
-    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "US"
-   ],
-   "creative_ids": [
-    "1654389444"
-   ],
-   "status": "ACTIVE",
-   "impressions": 992,
-   "clicks": 9,
-   "landing_page_clicks": 0,
-   "lead_form_opens": 6,
-   "linkedin_form_leads": 0,
-   "spend_usd": 191.25,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "general",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654389444.jpg"
   },
   {
    "ad_name": "leadgen_generic_busywork_demo_static",
@@ -3627,13 +3627,13 @@
    "creative_ids": [
     "1654438454"
    ],
-   "status": "ACTIVE",
-   "impressions": 895,
+   "status": "PAUSED",
+   "impressions": 925,
    "clicks": 8,
    "landing_page_clicks": 0,
    "lead_form_opens": 6,
    "linkedin_form_leads": 0,
-   "spend_usd": 184.57,
+   "spend_usd": 192.01,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -3655,13 +3655,13 @@
    "creative_ids": [
     "1654483624"
    ],
-   "status": "ACTIVE",
-   "impressions": 948,
+   "status": "PAUSED",
+   "impressions": 975,
    "clicks": 4,
    "landing_page_clicks": 0,
    "lead_form_opens": 3,
    "linkedin_form_leads": 0,
-   "spend_usd": 184.19,
+   "spend_usd": 189.18,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -3683,13 +3683,13 @@
    "creative_ids": [
     "1654419374"
    ],
-   "status": "ACTIVE",
-   "impressions": 979,
+   "status": "PAUSED",
+   "impressions": 1020,
    "clicks": 2,
    "landing_page_clicks": 0,
    "lead_form_opens": 0,
    "linkedin_form_leads": 0,
-   "spend_usd": 180.14,
+   "spend_usd": 187.41,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -3711,13 +3711,13 @@
    "creative_ids": [
     "1654560984"
    ],
-   "status": "ACTIVE",
-   "impressions": 934,
+   "status": "PAUSED",
+   "impressions": 968,
    "clicks": 6,
    "landing_page_clicks": 0,
    "lead_form_opens": 1,
    "linkedin_form_leads": 0,
-   "spend_usd": 178.65,
+   "spend_usd": 185.0,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -3739,13 +3739,13 @@
    "creative_ids": [
     "1654590684"
    ],
-   "status": "ACTIVE",
-   "impressions": 901,
+   "status": "PAUSED",
+   "impressions": 941,
    "clicks": 4,
    "landing_page_clicks": 0,
    "lead_form_opens": 3,
    "linkedin_form_leads": 0,
-   "spend_usd": 175.25,
+   "spend_usd": 184.36,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -3767,13 +3767,13 @@
    "creative_ids": [
     "1654483604"
    ],
-   "status": "ACTIVE",
-   "impressions": 863,
+   "status": "PAUSED",
+   "impressions": 897,
    "clicks": 4,
    "landing_page_clicks": 0,
    "lead_form_opens": 3,
    "linkedin_form_leads": 0,
-   "spend_usd": 174.3,
+   "spend_usd": 179.96,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -3795,13 +3795,13 @@
    "creative_ids": [
     "1654532554"
    ],
-   "status": "ACTIVE",
-   "impressions": 860,
-   "clicks": 3,
+   "status": "PAUSED",
+   "impressions": 894,
+   "clicks": 4,
    "landing_page_clicks": 0,
    "lead_form_opens": 3,
    "linkedin_form_leads": 0,
-   "spend_usd": 167.43,
+   "spend_usd": 173.44,
    "cta": [
     "REQUEST_DEMO"
    ],
@@ -3823,47 +3823,19 @@
    "creative_ids": [
     "1654551254"
    ],
-   "status": "ACTIVE",
-   "impressions": 846,
+   "status": "PAUSED",
+   "impressions": 878,
    "clicks": 3,
    "landing_page_clicks": 0,
    "lead_form_opens": 1,
    "linkedin_form_leads": 0,
-   "spend_usd": 164.71,
+   "spend_usd": 171.49,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "general",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654551254.jpg"
-  },
-  {
-   "ad_name": "leadgen_generic_quote_william_workflows_demo",
-   "ad_sets": [
-    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
-   ],
-   "lead_types": [
-    "Up market"
-   ],
-   "regions": [
-    "US"
-   ],
-   "creative_ids": [
-    "1654379774"
-   ],
-   "status": "ACTIVE",
-   "impressions": 789,
-   "clicks": 6,
-   "landing_page_clicks": 0,
-   "lead_form_opens": 2,
-   "linkedin_form_leads": 0,
-   "spend_usd": 159.38,
-   "cta": [
-    "REQUEST_DEMO"
-   ],
-   "format": "Static",
-   "persona": "general",
-   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654379774.jpg"
   },
   {
    "ad_name": "leadgen_generic_never_again_expert_static",
@@ -3879,19 +3851,47 @@
    "creative_ids": [
     "1654580814"
    ],
-   "status": "ACTIVE",
-   "impressions": 803,
+   "status": "PAUSED",
+   "impressions": 843,
    "clicks": 5,
    "landing_page_clicks": 0,
    "lead_form_opens": 5,
    "linkedin_form_leads": 0,
-   "spend_usd": 157.69,
+   "spend_usd": 164.63,
    "cta": [
     "REQUEST_DEMO"
    ],
    "format": "Static",
    "persona": "general",
    "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654580814.jpg"
+  },
+  {
+   "ad_name": "leadgen_generic_quote_william_workflows_demo",
+   "ad_sets": [
+    "us-en-prm-work_mgmt-lead_gen-banner-desktop-upmarket"
+   ],
+   "lead_types": [
+    "Up market"
+   ],
+   "regions": [
+    "US"
+   ],
+   "creative_ids": [
+    "1654379774"
+   ],
+   "status": "PAUSED",
+   "impressions": 814,
+   "clicks": 6,
+   "landing_page_clicks": 0,
+   "lead_form_opens": 2,
+   "linkedin_form_leads": 0,
+   "spend_usd": 164.55,
+   "cta": [
+    "REQUEST_DEMO"
+   ],
+   "format": "Static",
+   "persona": "general",
+   "image_url": "https://nymeria-ai.github.io/linkedin-tla-dashboard/prm-leads/media/1654379774.jpg"
   },
   {
    "ad_name": "leadgen_generic_never_again_expert_gif",
@@ -3907,13 +3907,13 @@
    "creative_ids": [
     "1654513264"
    ],
-   "status": "ACTIVE",
-   "impressions": 855,
+   "status": "PAUSED",
+   "impressions": 880,
    "clicks": 5,
    "landing_page_clicks": 1,
    "lead_form_opens": 2,
    "linkedin_form_leads": 0,
-   "spend_usd": 155.64,
+   "spend_usd": 160.09,
    "cta": [
     "REQUEST_DEMO"
    ],
