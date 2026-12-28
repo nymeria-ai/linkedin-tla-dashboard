@@ -5,9 +5,9 @@
   "scope": "PRM ad sets with lead_gen or up_market in the name, groups 691891854 + 1018304264, Airtable excluded",
   "note": "One row per ad name, summed across ad sets",
   "n": 366,
-  "ad_sets": 34,
+  "ad_sets": 35,
   "spend_usd": 362427.64,
-  "refreshed_at": "2026-12-28T08:50:19Z",
+  "refreshed_at": "2026-12-28T09:14:25Z",
   "refresh": "daily 07:45 Israel time"
  },
  "creatives": [
